@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Poppins', system-ui, sans-serif;
+
+  --color-brand-50: #ecfdf9;
+  --color-brand-100: #d1faf0;
+  --color-brand-200: #a6f2e0;
+  --color-brand-300: #6fe3cc;
+  --color-brand-400: #3accb4;
+  --color-brand-500: #17b19a;
+  --color-brand-600: #0d9082;
+  --color-brand-700: #0c7369;
+  --color-brand-800: #0d5c55;
+  --color-brand-900: #0e4c47;
+
+  --color-amber-glow: #f6b93b;
+
+  --color-plum-50: #f6f3fc;
+  --color-plum-100: #ece5f9;
+  --color-plum-500: #8b5cf6;
+  --color-plum-600: #7c3aed;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f6f8f7;
+  color: #14211f;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfe4e0;
+  border-radius: 999px;
+}
+
+.tap-highlight-none {
+  -webkit-tap-highlight-color: transparent;
+}
